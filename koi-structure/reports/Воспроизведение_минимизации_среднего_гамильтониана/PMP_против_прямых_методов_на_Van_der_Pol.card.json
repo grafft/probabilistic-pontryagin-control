@@ -1,0 +1,18 @@
+{
+  "id": "c-0a0647e9",
+  "board_id": "board-n-fdeb59c0",
+  "column_id": "running",
+  "title": "PMP против прямых методов на Van der Pol",
+  "description": "Проверить, даёт ли PMP со средним гамильтонианом меньшую стоимость управления, чем лучший прямой метод (SQP, BFGS, iCEM, Adam), на одних и тех же обученных ансамблях. 15 повторов по протоколу статьи, вердикт по 95% интервалу попарной разницы.",
+  "tags": [
+    "reproduction",
+    "vanderpol"
+  ],
+  "depends_on": [],
+  "linked_node_id": null,
+  "created_at": "2026-12-26T14:55:36Z",
+  "updated_at": "2026-12-26T15:01:19Z",
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "n-fdeb59c0"
+}

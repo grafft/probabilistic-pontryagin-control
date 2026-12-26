@@ -31,6 +31,7 @@ git_sync_branch: koi/research
 <!-- koi:kanban board-n-fdeb59c0 -->
 | backlog | running | done |
 | --- | --- | --- |
+|  | PMP против прямых методов на Van der Pol <!-- id:c-0a0647e9 created:2026-12-26T14:55:36Z updated:2026-12-26T15:01:19Z desc:Проверить, даёт ли PMP со средним гамильтонианом меньшую стоимость управления, чем лучший прямой метод (SQP, BFGS, iCEM, Adam), на одних и тех же обученных ансамблях. 15 повторов по протоколу статьи, вердикт по 95% интервалу попарной разницы. tags:reproduction,vanderpol --> |  |
 
 ## method: n-1a33855e
 
